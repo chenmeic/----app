@@ -4,6 +4,7 @@ import Sidebar from './components/Sidebar'
 import AddRecord from './pages/AddRecord'
 import BillList from './pages/BillList'
 import Statistics from './pages/Statistics'
+import CategoryManager from './pages/CategoryManager'
 
 export default function App() {
   const [currentPage, setCurrentPage] = useState<PageType>('add')
@@ -16,6 +17,8 @@ export default function App() {
         return <BillList />
       case 'stats':
         return <Statistics />
+      case 'categories':
+        return <CategoryManager />
     }
   }
 

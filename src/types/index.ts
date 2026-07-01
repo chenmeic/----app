@@ -5,6 +5,7 @@ export interface PrimaryCategory {
   id: string
   name: string
   icon: string
+  isPreset: boolean // true=系统预置（不可删除/改名），false=用户自建
 }
 
 /** 二级分类 */
@@ -12,6 +13,7 @@ export interface SecondaryCategory {
   id: string
   parentId: string // 所属一级分类的 id
   name: string
+  isPreset: boolean // true=系统预置（不可删除/改名），false=用户自建
 }
 
 /** 完整分类信息 */
@@ -71,4 +73,4 @@ export interface MonthlyOverview {
 
 // ===== 页面导航类型 =====
 
-export type PageType = 'add' | 'list' | 'stats'
+export type PageType = 'add' | 'list' | 'stats' | 'categories'
