@@ -1,6 +1,6 @@
 import { useState, useMemo } from 'react'
 import { getAllBills, deleteBill } from '../data/db'
-import { getPrimaryById, getSecondaryById, primaryCategories } from '../data/categories'
+import { getPrimaryById, getSecondaryById, primaryCategories as getPrimaryCategories } from '../data/categories'
 import type { BillRecord } from '../types'
 
 export default function BillList() {
@@ -75,7 +75,7 @@ export default function BillList() {
         >
           全部
         </button>
-        {primaryCategories.map((cat) => (
+        {getPrimaryCategories().map((cat) => (
           <button
             key={cat.id}
             onClick={() => setFilterCategory(cat.id)}

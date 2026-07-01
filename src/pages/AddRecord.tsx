@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { primaryCategories, getSecondaryByParentId, getPrimaryById, getSecondaryById } from '../data/categories'
+import { primaryCategories as getPrimaryCategories, getSecondaryByParentId, getPrimaryById, getSecondaryById } from '../data/categories'
 import { addBill } from '../data/db'
 import type { BillFormData } from '../types'
 
@@ -100,7 +100,7 @@ export default function AddRecord() {
         <div>
           <label className="block text-sm font-medium text-gray-600 mb-2">分类</label>
           <div className="grid grid-cols-5 gap-2">
-            {primaryCategories.map((cat) => (
+            {getPrimaryCategories().map((cat) => (
               <button
                 key={cat.id}
                 onClick={() => handlePrimaryChange(cat.id)}
