@@ -67,8 +67,8 @@ const PRESET_SECONDARIES: SecondaryCategory[] = [
 
 // ===== 用户自建分类存储（localStorage） =====
 
-const USER_PRIMARY_KEY = 'cm-accounting-user-primaries'
-const USER_SECONDARY_KEY = 'cm-accounting-user-secondaries'
+const USER_PRIMARY_KEY = 'accounting-app-user-primaries'
+const USER_SECONDARY_KEY = 'accounting-app-user-secondaries'
 
 function loadUserPrimaries(): PrimaryCategory[] {
   try {

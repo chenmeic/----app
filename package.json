@@ -1,7 +1,7 @@
 {
-  "name": "cm-accounting",
+  "name": "accounting-app",
   "version": "1.0.0",
-  "description": "cm记账 - 简洁的个人桌面记账应用",
+  "description": "记账app - 简洁的个人桌面记账应用",
   "main": "electron/main.js",
   "scripts": {
     "dev": "vite",
@@ -34,8 +34,8 @@
     "wait-on": "^9.0.10"
   },
   "build": {
-    "appId": "com.cm.accounting",
-    "productName": "cm记账",
+    "appId": "com.accounting.app",
+    "productName": "记账app",
     "directories": {
       "output": "release"
     },

@@ -4,7 +4,7 @@ import { getPrimaryById, getSecondaryById } from './categories'
 // ===== 数据库初始化 =====
 
 // 使用 localStorage 作为轻量存储（后续可迁移到 SQLite）
-const STORAGE_KEY = 'cm-accounting-bills'
+const STORAGE_KEY = 'accounting-app-bills'
 
 function getBills(): BillRecord[] {
   try {

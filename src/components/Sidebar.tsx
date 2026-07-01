@@ -17,7 +17,7 @@ export default function Sidebar({ currentPage, onNavigate }: SidebarProps) {
     <aside className="w-48 bg-white border-r border-gray-200 flex flex-col select-none">
       {/* App Logo / Title */}
       <div className="h-16 flex items-center px-5 border-b border-gray-100">
-        <span className="text-xl font-bold text-indigo-600">cm记账</span>
+        <span className="text-xl font-bold text-indigo-600">记账app</span>
       </div>
 
       {/* 导航菜单 */}
