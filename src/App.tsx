@@ -22,6 +22,8 @@ export default function App() {
         return <CategoryManager />
       case 'snake':
         return <SnakeGame />
+      default:
+        return <AddRecord />
     }
   }
 
