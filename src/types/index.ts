@@ -73,4 +73,4 @@ export interface MonthlyOverview {
 
 // ===== 页面导航类型 =====
 
-export type PageType = 'add' | 'list' | 'stats' | 'categories'
+export type PageType = 'add' | 'list' | 'stats' | 'categories' | 'snake'

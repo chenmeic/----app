@@ -10,6 +10,7 @@ const navItems: { id: PageType; label: string; icon: string }[] = [
   { id: 'list', label: '账单列表', icon: '📋' },
   { id: 'stats', label: '月度统计', icon: '📊' },
   { id: 'categories', label: '管理分类', icon: '🔧' },
+  { id: 'snake', label: '贪吃蛇', icon: '🐍' },
 ]
 
 export default function Sidebar({ currentPage, onNavigate }: SidebarProps) {

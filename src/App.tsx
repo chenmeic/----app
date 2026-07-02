@@ -5,6 +5,7 @@ import AddRecord from './pages/AddRecord'
 import BillList from './pages/BillList'
 import Statistics from './pages/Statistics'
 import CategoryManager from './pages/CategoryManager'
+import SnakeGame from './pages/SnakeGame'
 
 export default function App() {
   const [currentPage, setCurrentPage] = useState<PageType>('add')
@@ -19,6 +20,8 @@ export default function App() {
         return <Statistics />
       case 'categories':
         return <CategoryManager />
+      case 'snake':
+        return <SnakeGame />
     }
   }
 
